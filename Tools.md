@@ -1,0 +1,2 @@
+- https://developer.twitter.com/en/portal/dashboard
+- https://web.social-dog.net/
